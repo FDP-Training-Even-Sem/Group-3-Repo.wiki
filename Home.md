@@ -1,7 +1,7 @@
 # Engineering Exploration Task
 ## Automatic Aggregate Sorting Machine 
 ### Need Statement
-Group Three Construction Company needs a mechanical device which sorts the different size particles of aggregates in their work site.
+Group Three Consultancy Company needs a mechanical device which sorts the different size particles of aggregates in their work site.
 
 ### Questionaries
 |Sl. No.|Questions|Answers|Category|
