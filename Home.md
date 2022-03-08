@@ -20,3 +20,14 @@ Group Three Consultancy Company needs a mechanical device which sorts the differ
 ### Problem statement
 Design a semi-automatic aggregates sorting machine, which able to sort the aggregates by its particle size. The machine should be user friendly and portable. It should consume space area not exceeding 9 sqft and should run on electricity and solar (on lack of electricity). It should be able to carry and process up to 5 Kgs of aggregates weight and should be able to run continuously for minimum 3 Hours. The necessary indicators at work start & end are inevitable and client budget should not exceed 10000/-.  
 
+### Function Tree
+The Function tree for aggregate sorting machine is illustrated as follows:
+
+
+### Morphological Table
+
+
+### Model Design
+
+
+
