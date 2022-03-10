@@ -40,6 +40,7 @@ The Function tree for aggregate sorting machine is illustrated as follows:
 ### Model Design
 |Model 1|Model 2|
 |-------|-------|
+|M1.1.jpg|M1.1.jpg|
 
 
 
