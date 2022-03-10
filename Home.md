@@ -30,11 +30,11 @@ The Function tree for aggregate sorting machine is illustrated as follows:
 ### Morphological Table
 |Sl. No.|Particular|Choice 1|Choice 2|Choice 3|
 |-------|----------|--------|--------|--------|
-|1.|Sievers|Circular 300mm dia.|Square 300mm sides|Rectangular 300 X 400mm sides|
-|2.|Sievers make|Steel|Aluminium|Cast Iron|
-|3.|Vibrator type|Internal vibrator|Surface Vibrator| form Vibrator|
-|4.|Sensors|Vision & Imaging Sensors with Load Sensors|Proximity Sensors with Load sensors|Force/Load Sensor Only|
-|5.|Display|Plasma|Organic light-emitting diode(OLED)|Liquid crystal displays(LCD)|
+|1.|Sievers|**Circular 300mm dia.**|Square 300mm sides|Rectangular 300 X 400mm sides|
+|2.|Sievers make|Steel|**Aluminium**|Cast Iron|
+|3.|Vibrator type|Internal vibrator|Surface Vibrator|**form Vibrator**|
+|4.|Sensors|Vision & Imaging Sensors with Load Sensors|**Proximity Sensors with Load sensors**|Force/Load Sensor Only|
+|5.|Display|Plasma|Organic light-emitting diode(OLED)|**Liquid crystal displays(LCD)**|
 |6.|Graph Computation|xyz method|abc method|pqr method|
  
 ### Model Design
