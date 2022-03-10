@@ -22,6 +22,10 @@ Design a semi-automatic aggregates sorting machine, which able to sort the aggre
 
 ### Function Tree
 The Function tree for aggregate sorting machine is illustrated as follows:
+|Automatic Aggregate Sorting Machine|
+|Sort the Aggregates|Sense the Aggregates particle sizes|Produce the Seive analysis graph|
+|-------------------|-----------------------------------|--------------------------------|
+|through Vibrator mechanism|through sensors mechanism|through mathematical computation & electronic printing the results of computation| 
 
 
 ### Morphological Table
