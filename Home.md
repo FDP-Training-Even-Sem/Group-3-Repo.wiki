@@ -51,6 +51,10 @@ The Function tree for aggregate sorting machine is illustrated as follows:
 |4|Cost Effectiveness|08|Datum|+|++|
 |5|Maintenance|06|Datum|+|-|
 |6|Safety|07|Datum|+|-|
+||+ score||00|48|24|
+||- score||00|00|-27|
+||Total score||00|48|-3|
+
 
 
 
