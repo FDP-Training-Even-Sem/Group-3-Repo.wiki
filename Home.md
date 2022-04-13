@@ -42,6 +42,16 @@ The Function tree for aggregate sorting machine is illustrated as follows:
 |-------|-------|-------|
 |<img src="https://github.com/FDP-Training-Even-Sem/Group-3-Repo/blob/main/M1.1.jpg?raw=true" height="500" width="700">|<img src="https://github.com/FDP-Training-Even-Sem/Group-3-Repo/blob/main/M2.1.jpg?raw=true" height="500" width="700">|<img src= "https://user-images.githubusercontent.com/100401466/163129167-b61d1622-9f12-4d0b-a7c7-2a7af7cfa0e5.png" height="500" width="700">|
 
+### Pugh Chart
+|Sl. No.| Objectives  | Weightage| Model 1| Model 2 | Model 3|
+|-------|-------------|----------|--------|---------|--------|
+|1|Aesthetics|05|Datum|++|-|
+|2|Semi-automatic|08|Datum|+|+|
+|3|Portability|09|Datum|+|-|
+|4|Cost Effectiveness|08|Datum|+|++|
+|5|Maintenance|06|Datum|+|-|
+|6|Safety|07|Datum|+|-|
+
 
 
 
